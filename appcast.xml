@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Gauge</title>
+    <link>https://raw.githubusercontent.com/wormeyman/gauge-releases/main/appcast.xml</link>
+    <description>Updates for Gauge, a private system monitor for macOS.</description>
+    <language>en</language>
+    <!-- Newest release first. release.sh inserts items here. -->
+  </channel>
+</rss>
